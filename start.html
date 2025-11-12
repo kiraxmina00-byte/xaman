@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xaman | Setup a passcode</title>
+        <link rel="icon" href="img/favicon.jpg" type="image/x-icon">
+</head>
+<body>
+    <div class="">
+         <img src="img/image.png" alt="Xaman Logo">
+        <h1>Setup a Passcode</h1>
+        <p>We use the passcode to lock the app, confirm settings and to keep your account secure.</p>
+
+        <img class="xampass" src="img/img15.webp" alt="Xaman Password Image">
+        <input type="password" placeholder="Enter Passcode">
+        <input type="password" placeholder="Confirm Passcode">
+
+        <button onclick="window.location.href='./account.html'">Continue</button>
+    </div>
+
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background: url(img/bgg.png) no-repeat center center fixed;
+            height: 100vh;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        div {
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;   
+        }
+       
+        h1 {
+            color: #fff;
+            margin-top: 20px;
+            font-size: 2.5rem;
+            font-weight: 700;
+            line-height: 1.5;
+            margin-top: 50px;
+        }
+
+        p {
+            color: #666;
+            font-size: 1.2rem;
+            line-height: 1.5;
+            margin-top: -10px;
+            margin-bottom: 30px;
+        }
+
+        .xampass{
+            margin-top: 10px;
+            margin-bottom: 40px;
+            width: 100px;
+        }
+
+        input[type="password"] {
+            width: 300px;
+            padding: 15px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+
+ button {
+            background-color: #0030CF;
+            color: white;
+            border: none;
+            padding: 15px 70px;
+            border-radius: 0;
+            cursor: pointer;
+            font-size: 1rem;
+            margin-top: 40px;
+            box-shadow: #0056b3 0px 4px 8px 0px;
+        }
+
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</body>
+</html>

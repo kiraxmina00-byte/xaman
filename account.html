@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xaman | Import your existing account or create a new account.</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="icon" href="img/favicon.jpg" type="image/x-icon">
+  </head>
+  <body>
+    <div>
+      <img src="img/image.png" alt="Xaman Logo" />
+      <h1>Welcome to Xaman</h1>
+      <p>
+        Import your existing account or create a new account to get started.
+      </p>
+
+      <img class="xamacc" src="img/img06.webp" alt="Xaman Account Image" />
+
+      <button>
+       <i class="fa-solid fa-plus"></i> Create a new account
+      </button>
+      <button class="import TriggerSecret">
+       <i class="fa-solid fa-share"></i> import an existing wallet
+      </button>
+      <p style="margin-top: 15px; margin-bottom: 10px; font-size: .8rem;">OR</p>
+        <button class="tangem" onclick="window.location.href='./index.html'">
+           <i class="fa-solid fa-credit-card"></i> Add Tangem Card
+    </div>
+
+
+    <section class="secretType">
+        <h1>Secret type</h1>
+        <p style="margin-bottom: 80px; font-size: 1rem;">Please select your account secret type</p>
+
+
+        <div class="secretbox"> 
+            <i class="fa-solid fa-circle"></i>
+            <div class="secretinfo">
+                <h3>Secret numbers</h3>
+                <p>Not available at the moment.</p>
+            </div>
+        </div>
+
+         <div class="secretbox" onclick="window.location.href='./seed.html'"> 
+            <i class="fa-solid fa-circle"></i>
+            <div class="secretinfo">
+                <h3>Family seed / Private Key</h3>
+                <p>E.g sXb1c3aX... or EDAF9E...</p>
+            </div>
+        </div>
+
+         <div class="secretbox" onclick="window.location.href='./mnemonic.html'"> 
+            <i class="fa-solid fa-circle"></i>
+            <div class="secretinfo">
+                <h3>Mnemonic</h3>
+                <p>Based on 12, 16 or 24 words.</p>
+            </div>
+        </div>
+    </section>
+  </body>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+      background: url(img/bgg.png) no-repeat center center fixed;
+      height: 100vh;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    div {
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    h1 {
+      color: #fff;
+      margin-top: 20px;
+      font-size: 2.5rem;
+      font-weight: 700;
+      line-height: 1.5;
+      margin-top: 50px;
+    }
+
+    p {
+      color: #666;
+      font-size: 1.2rem;
+      line-height: 1.5;
+      margin-top: -10px;
+      margin-bottom: 30px;
+    }
+
+    .xamacc {
+      margin-top: 10px;
+      margin-bottom: 40px;
+      width: 300px;
+    }
+
+    input[type="password"] {
+      width: 300px;
+      padding: 15px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    button {
+      background-color: #0030cf;
+      color: white;
+      border: none;
+      padding: 15px 70px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: .8rem;
+      margin-top: 20px;
+      box-shadow: #1964b4 0px 4px 8px 0px;
+    }
+
+    .import {
+      margin-top: 20px;
+      background-color: #5070a1;
+      color: white;
+    }
+
+    .tangem {
+        margin-top: -5px;
+      background-color: #fff;
+      color: #000;
+    }
+
+    .tangem:hover {
+      background-color: #e0e0e0;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    .secretType{
+        width: 40%;
+        position: fixed;
+        height: 100vh;
+        top: 0;
+        left: 30%;
+        background-color: rgba(0, 0, 0, 1);
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+
+    .secretType h1{
+        margin-top: 80px;
+        font-size: 1.3rem;
+        line-height: 1.5;
+    }
+
+    .secretbox{
+        width: 250px;
+        background-color: #212123;
+        border: none;
+        border-radius: 10px;
+        display: flex;
+        text-align: left;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 0;
+        cursor: pointer;
+        height: 60px;
+    }
+
+    
+
+    .secretbox i{
+        font-size: 1.3rem;
+        color: #666;
+        margin-left: 15px;
+    }
+
+    .secretbox:hover{
+        border: 2px solid #0030cf;
+    }
+
+
+    .secretbox:hover i{
+        color: #0030cf;
+    }
+
+    .secretbox:hover .secretinfo, .secretbox:hover .secretinfo p{
+        color: #fff;
+    }
+
+    .secretinfo{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 0;
+        margin-left: 15px;
+        color: #666;
+        margin-top: 15px;
+    }
+
+    .secretinfo h3{
+        font-size: .9rem;
+        font-weight: 500;
+        text-align: left;
+    }
+
+    .secretinfo p{
+        font-size: .8rem;
+        text-align: left;
+    }
+  </style>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+  const triggers = document.querySelectorAll(".TriggerSecret");
+  const popup = document.querySelector(".secretType");
+
+  // Show the popup when any trigger is clicked
+  triggers.forEach(trigger => {
+    trigger.addEventListener("click", (e) => {
+      e.stopPropagation(); // Prevent immediate close
+      popup.style.display = "flex"; // Show popup
+    });
+  });
+
+  // Hide popup when clicking outside of it
+  document.addEventListener("click", (e) => {
+    if (!popup.contains(e.target)) {
+      popup.style.display = "none"; // Hide popup
+    }
+  });
+
+  // Prevent closing when clicking inside the popup
+  popup.addEventListener("click", (e) => {
+    e.stopPropagation();
+  });
+});
+
+  </script>
+</html>
